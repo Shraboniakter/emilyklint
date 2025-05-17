@@ -27,7 +27,6 @@ class CustomBottom extends StatelessWidget {
           decoration:BoxDecoration(
           borderRadius: BorderRadius.circular(10),
             color: backgroundColor ?? AppColors.purpleColor
-
       ) ,
 
 
