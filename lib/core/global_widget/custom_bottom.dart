@@ -10,6 +10,7 @@ class CustomBottom extends StatelessWidget {
   final Color? backgroundColor;
   final bool? textColor;
   final bool showGoogleIcon;
+  final Function onClick;
 
   const CustomBottom({
     super.key,
@@ -18,39 +19,43 @@ class CustomBottom extends StatelessWidget {
     this.textColor,
     this.isBorer,
     required this.showGoogleIcon,
-
+    required this.onClick,
   });
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      width: double.infinity,
-      height: 48.h,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(10),
-        color:
-            isBorer ?? false
-                ? AppColors.purpleColor.withOpacity(0.2)
-                : AppColors.purpleColor,
-      ),
-      child: Center(
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            if(showGoogleIcon)
-              Image.asset(AssetPath.google),
-              if(showGoogleIcon)
-            SizedBox(width: 5,),
-            CustomTextRoboto(
-              color:
-                  textColor ?? false
-                      ? AppColors.whiteColor
-                      : AppColors.blackColor,
-              text: text,
-              size: 14.sp,
-              fontWeight: FontWeight.w500,
-            ),
-          ],
+    return InkWell(
+      onTap: () {
+        print("clicked");
+        onClick();
+      },
+      child: Container(
+        width: double.infinity,
+        height: 48.h,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(10),
+          color:
+              isBorer ?? false
+                  ? AppColors.purpleColor.withOpacity(0.2)
+                  : AppColors.purpleColor,
+        ),
+        child: Center(
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              if (showGoogleIcon) Image.asset(AssetPath.google),
+              if (showGoogleIcon) SizedBox(width: 5),
+              CustomTextRoboto(
+                color:
+                    textColor ?? false
+                        ? AppColors.whiteColor
+                        : AppColors.blackColor,
+                text: text,
+                size: 14.sp,
+                fontWeight: FontWeight.w500,
+              ),
+            ],
+          ),
         ),
       ),
     );

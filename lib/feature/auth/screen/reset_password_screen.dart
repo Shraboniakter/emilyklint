@@ -2,9 +2,11 @@ import 'package:emilyklint/core/global_widget/custom_text_roboto.dart';
 import 'package:emilyklint/core/utils/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/get.dart';
 
 import '../../../core/global_widget/custom_bottom.dart';
 import '../../../core/global_widget/custom_textfield.dart';
+import '../../../core/route/route.dart';
 
 class ResetPassword extends StatelessWidget {
   const ResetPassword({super.key});
@@ -40,7 +42,7 @@ class ResetPassword extends StatelessWidget {
                 size: 16.sp,
                 color: AppColors.greyColor,
               ),
-              SizedBox(height: 30,),
+              SizedBox(height: 30),
               CustomTextRoboto(
                 text: "E-mail",
                 fontWeight: FontWeight.w500,
@@ -50,14 +52,15 @@ class ResetPassword extends StatelessWidget {
               ),
               SizedBox(height: 10),
               CustomTextfield(hintText: "Enter your mail address"),
-              SizedBox(height:50 ,),
+              SizedBox(height: 50),
               CustomBottom(
                 text: "Send Code",
                 textColor: true,
                 showGoogleIcon: false,
+                onClick: () {
+              Get.toNamed(AppRoutes.verify);
+                },
               ),
-
-
             ],
           ),
         ),

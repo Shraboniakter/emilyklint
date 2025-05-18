@@ -2,7 +2,7 @@ import 'package:emilyklint/core/route/route.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
 
-import '../../auth/screen/signin.dart';
+import '../../auth/screen/signin_screen.dart';
 
 class SplashController extends GetxController{
 

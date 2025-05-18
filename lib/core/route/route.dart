@@ -1,17 +1,19 @@
-import 'package:emilyklint/feature/auth/screen/reset_password.dart';
-import 'package:emilyklint/feature/auth/screen/signup.dart';
-import 'package:emilyklint/feature/auth/screen/verfiy.dart';
+import 'package:emilyklint/feature/auth/screen/create_new_password.dart';
+import 'package:emilyklint/feature/auth/screen/reset_password_screen.dart';
+import 'package:emilyklint/feature/auth/screen/signup_screen.dart';
+import 'package:emilyklint/feature/auth/screen/verify_screen.dart';
 import 'package:emilyklint/feature/splash/screen/splash_screen.dart';
 import 'package:get/get.dart';
 
-import '../../feature/auth/screen/signin.dart';
+import '../../feature/auth/screen/signin_screen.dart';
 
 class AppRoutes{
   static const String splash = "/splash";
   static const String signin="/signin";
   static const String signup="/signup";
   static const String resetpassword="/resetpassword";
-  static const String verfiy="/verfiy";
+  static const String verify="/Verify";
+  static const String create_new_password="/create_new_password";
 
 
   final List <GetPage> pages= [
@@ -19,7 +21,8 @@ class AppRoutes{
     GetPage(name: signin, page: ()=> SignIn_Screen ()),
     GetPage(name: signup, page: ()=> Signup()),
     GetPage(name: resetpassword, page: ()=> ResetPassword()),
-    GetPage(name: verfiy, page: ()=> Verfiy()),
+    GetPage(name: verify, page: ()=> VerifyScreen()),
+    GetPage(name: create_new_password, page:()=> CreateNewPassword()),
 
   ];
 }

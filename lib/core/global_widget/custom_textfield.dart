@@ -17,6 +17,7 @@ class CustomTextfield extends StatelessWidget {
   final Widget? suffix;
   final String? Function(String?)? validator;
   final bool? enable;
+  final Icon? icon;
 
 
   const CustomTextfield({super.key,
@@ -31,7 +32,8 @@ class CustomTextfield extends StatelessWidget {
     this.colorTrue,
     this.suffix,
     this.validator,
-    this.enable
+    this.enable,
+    this.icon
 
 
   });
@@ -39,7 +41,6 @@ class CustomTextfield extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return TextFormField(
-
 
       controller: controller,
       keyboardType: keyboardType,
@@ -54,9 +55,11 @@ class CustomTextfield extends StatelessWidget {
 
 
         ) ,
+
         hintText: hintText,
+        prefixIcon: icon,
         filled: true,
-        suffixIcon: suffix,
+        suffixIcon: suffix ?? icon,
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8.r),
           borderSide: BorderSide(
