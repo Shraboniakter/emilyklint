@@ -1,4 +1,4 @@
-import 'package:emilyklint/feature/splash/route/route.dart';
+import 'package:emilyklint/core/route/route.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
 

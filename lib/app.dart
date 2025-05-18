@@ -1,5 +1,5 @@
 import 'package:emilyklint/core/binding/binding.dart';
-import 'package:emilyklint/feature/splash/route/route.dart';
+import 'package:emilyklint/core/route/route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
