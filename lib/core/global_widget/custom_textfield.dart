@@ -46,9 +46,7 @@ class CustomTextfield extends StatelessWidget {
       keyboardType: keyboardType,
       validator: validator,
       maxLines: max,
-
       obscureText: obscureText ?? false,
-
       decoration: InputDecoration(
         hintStyle:GoogleFonts.roboto(
           fontSize: 16.sp,

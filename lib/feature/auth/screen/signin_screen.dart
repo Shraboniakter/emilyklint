@@ -4,6 +4,7 @@ import 'package:emilyklint/core/global_widget/custom_text_roboto.dart';
 import 'package:emilyklint/core/global_widget/custom_textfield.dart';
 import 'package:emilyklint/core/utils/app_colors.dart';
 import 'package:emilyklint/core/utils/assetpaths.dart';
+import 'package:emilyklint/feature/auth/controller/auth_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -13,34 +14,53 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../../core/route/route.dart';
 
 class SignIn_Screen extends StatelessWidget {
-  const SignIn_Screen({super.key});
+  SignIn_Screen({super.key});
+  final _formKey = GlobalKey<FormState>();
 
   @override
   Widget build(BuildContext context) {
+    final authController = Get.find<AuthController>();
+
     return Scaffold(
       appBar: AppBar(
-
         leading: Icon(Icons.arrow_back),
 
         centerTitle: true,
         title: CustomTextRoboto(text: "Sign In", color: AppColors.blackColor),
       ),
-      body: SafeArea(
+      body: Form(
+        key: _formKey,
         child: SingleChildScrollView(
           child: Padding(
-            padding: const EdgeInsets.all(16.0),
+            padding: EdgeInsets.all(16.0.r),
             child: Column(
+              //E-mail
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 CustomTextRoboto(
                   text: "E-mail",
                   fontWeight: FontWeight.w500,
 
-                  size: 18.sp,
+                  size: 18.spMin,
                   color: AppColors.blackColor,
                 ),
-                SizedBox(height: 5),
-                CustomTextfield(hintText: "Enter your mail address"),
+                SizedBox(height: 5.h),
+                CustomTextfield(
+                  controller: authController.emailC,
+                  hintText: "Enter your mail address",
+                  validator: (value) {
+                    if (value == null || value.trim().isEmpty) {
+                      return 'E-mail is required';
+                    }
+                    final emailRegex = RegExp(
+                      r'^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$',
+                    );
+                    if (!emailRegex.hasMatch(value.trim())) {
+                      return 'Enter a valid email';
+                    }
+                    return null;
+                  },
+                ),
                 SizedBox(height: 20),
                 CustomTextRoboto(
                   text: "Password",
@@ -49,7 +69,20 @@ class SignIn_Screen extends StatelessWidget {
                   color: AppColors.blackColor,
                 ),
                 SizedBox(height: 5),
-                CustomTextfield(hintText: "********"),
+                CustomTextfield(
+                  validator: (value) {
+                    if (value == null || value.isEmpty) {
+                      return 'Password is required';
+                    }
+                    if (value.length < 6) {
+                      return 'Password must be at least 6 characters';
+                    }
+                    return null;
+                  },
+                  controller: authController.passwordC,
+
+                  hintText: "********",
+                ),
                 SizedBox(height: 30),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -81,7 +114,14 @@ class SignIn_Screen extends StatelessWidget {
                 CustomBottom(
                   text: "Sign In",
                   textColor: true,
-                  showGoogleIcon: false, onClick: (){},
+                  showGoogleIcon: false,
+                  onClick: () {
+                    if (_formKey.currentState!.validate()) {
+                      debugPrint(
+                        "E-mail:${authController.emailC.text}, pass:${authController.passwordC.text}",
+                      );
+                    }
+                  },
                 ),
                 SizedBox(height: 20),
                 Center(
@@ -98,7 +138,8 @@ class SignIn_Screen extends StatelessWidget {
                   text: "Sign In with Google",
                   textColor: false,
                   isBorer: true,
-                  showGoogleIcon: true, onClick: (){},
+                  showGoogleIcon: true,
+                  onClick: () {},
                 ),
                 SizedBox(height: 220.h),
 
