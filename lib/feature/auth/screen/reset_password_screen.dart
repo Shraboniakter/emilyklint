@@ -15,6 +15,11 @@ class ResetPassword extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        leading: InkWell(
+          onTap: (){
+            Get.offAllNamed(AppRoutes.signup);
+          },
+            child: Icon(Icons.arrow_back)),
         centerTitle: true,
         title: CustomTextRoboto(
           text: "Reset Password",

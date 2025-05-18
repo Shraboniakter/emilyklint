@@ -16,7 +16,11 @@ class CreateNewPassword extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        leading: Icon(Icons.arrow_back),
+        leading: InkWell(
+          onTap: (){
+            Get.offAllNamed(AppRoutes.verify);
+          },
+            child: Icon(Icons.arrow_back)),
 
         centerTitle: true,
         title: CustomTextRoboto(
@@ -79,7 +83,10 @@ class CreateNewPassword extends StatelessWidget {
                   text: "Reset Password",
                   textColor: true,
                   showGoogleIcon: false,
-                  onClick: () {},
+                  onClick: () {
+                    Get.toNamed(AppRoutes.password_changed);
+
+                  },
                 ),
               ],
             ),

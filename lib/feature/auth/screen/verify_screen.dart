@@ -40,7 +40,11 @@ class VerifyScreen extends StatelessWidget {
     );
     return Scaffold(
       appBar: AppBar(
-        leading: Icon(Icons.arrow_back),
+        leading: InkWell(
+          onTap: (){
+            Get.offAllNamed(AppRoutes.resetpassword);
+          },
+            child: Icon(Icons.arrow_back)),
 
         centerTitle: true,
         title: CustomTextRoboto(

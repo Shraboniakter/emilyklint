@@ -14,11 +14,12 @@ class Signup extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        leading:  InkWell(
-          onTap: (){
+        leading: InkWell(
+          onTap: () {
             Get.offAllNamed(AppRoutes.signin);
           },
-            child: Icon(Icons.arrow_back)),
+          child: Icon(Icons.arrow_back),
+        ),
         centerTitle: true,
         title: CustomTextRoboto(text: "Sign Up", color: AppColors.blackColor),
       ),
@@ -58,42 +59,12 @@ class Signup extends StatelessWidget {
                 SizedBox(height: 5),
                 CustomTextfield(hintText: "********"),
                 SizedBox(height: 30),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Transform.scale(
-                      scale: 1.6,
-                      child: Checkbox(
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(4),
-                        ),
-                        checkColor: AppColors.purpleColor,
-                        activeColor: AppColors.purpleColor.withOpacity(0.2),
-                        value: true,
-                        onChanged: (value) {},
-                      ),
-                    ),
-
-                    InkWell(
-                      onTap: (){
-                        Get.toNamed(AppRoutes.resetpassword);
-                      },
-                      child: CustomTextRoboto(
-                        text: "Forgot Password?",
-                        color: AppColors.purpleColor,
-                        size: 14.sp,
-                        fontWeight: FontWeight.w500,
-                      ),
-                    ),
-                  ],
-                ),
-
-                SizedBox(height: 30),
 
                 CustomBottom(
                   text: "Sign Up",
                   textColor: true,
-                  showGoogleIcon: false, onClick: (){},
+                  showGoogleIcon: false,
+                  onClick: () {},
                 ),
                 SizedBox(height: 20),
                 Center(
@@ -110,7 +81,8 @@ class Signup extends StatelessWidget {
                   text: "Sign Up with Google",
                   textColor: false,
                   isBorer: true,
-                  showGoogleIcon: true, onClick: (){},
+                  showGoogleIcon: true,
+                  onClick: () {},
                 ),
                 SizedBox(height: 130.h),
 
@@ -125,14 +97,19 @@ class Signup extends StatelessWidget {
                           size: 14.sp,
                         ),
                         InkWell(
-                          onTap: (){
+                          onTap: () {
                             Get.back();
                           },
-                          child: CustomTextRoboto(
-                            text: "Sign In",
-                            color: AppColors.purpleColor,
-                            size: 14.sp,
-                            fontWeight: FontWeight.w500,
+                          child: InkWell(
+                            onTap: (){
+                              Get.offAllNamed(AppRoutes.signin);
+                            },
+                            child: CustomTextRoboto(
+                              text: "Sign In",
+                              color: AppColors.purpleColor,
+                              size: 14.sp,
+                              fontWeight: FontWeight.w500,
+                            ),
                           ),
                         ),
                       ],

@@ -1,4 +1,5 @@
 import 'package:emilyklint/feature/auth/screen/create_new_password.dart';
+import 'package:emilyklint/feature/auth/screen/password_changed.dart';
 import 'package:emilyklint/feature/auth/screen/reset_password_screen.dart';
 import 'package:emilyklint/feature/auth/screen/signup_screen.dart';
 import 'package:emilyklint/feature/auth/screen/verify_screen.dart';
@@ -14,6 +15,7 @@ class AppRoutes{
   static const String resetpassword="/resetpassword";
   static const String verify="/Verify";
   static const String create_new_password="/create_new_password";
+  static const String password_changed="/password_changed";
 
 
   final List <GetPage> pages= [
@@ -23,6 +25,7 @@ class AppRoutes{
     GetPage(name: resetpassword, page: ()=> ResetPassword()),
     GetPage(name: verify, page: ()=> VerifyScreen()),
     GetPage(name: create_new_password, page:()=> CreateNewPassword()),
+    GetPage(name: password_changed, page: ()=> PasswordChanged()),
 
   ];
 }

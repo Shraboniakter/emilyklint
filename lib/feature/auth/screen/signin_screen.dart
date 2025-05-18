@@ -23,6 +23,7 @@ class SignIn_Screen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
+        scrolledUnderElevation: 0,
         leading: Icon(Icons.arrow_back),
 
         centerTitle: true,
@@ -100,11 +101,16 @@ class SignIn_Screen extends StatelessWidget {
                       ),
                     ),
 
-                    CustomTextRoboto(
-                      text: "Forgot Password?",
-                      color: AppColors.purpleColor,
-                      size: 14.sp,
-                      fontWeight: FontWeight.w500,
+                    InkWell(
+                      onTap: (){
+                        Get.toNamed(AppRoutes.resetpassword);
+                      },
+                      child: CustomTextRoboto(
+                        text: "Forgot Password?",
+                        color: AppColors.purpleColor,
+                        size: 14.sp,
+                        fontWeight: FontWeight.w500,
+                      ),
                     ),
                   ],
                 ),
@@ -116,9 +122,13 @@ class SignIn_Screen extends StatelessWidget {
                   textColor: true,
                   showGoogleIcon: false,
                   onClick: () {
+
+
                     if (_formKey.currentState!.validate()) {
                       debugPrint(
                         "E-mail:${authController.emailC.text}, pass:${authController.passwordC.text}",
+
+
                       );
                     }
                   },
