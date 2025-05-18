@@ -122,6 +122,7 @@ class SignIn_Screen extends StatelessWidget {
                   textColor: true,
                   showGoogleIcon: false,
                   onClick: () {
+                    Get.toNamed(AppRoutes.home_screen);
 
 
                     if (_formKey.currentState!.validate()) {
