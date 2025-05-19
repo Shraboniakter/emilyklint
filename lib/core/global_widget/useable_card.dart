@@ -10,10 +10,24 @@ class UseableCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Card(
-      color:Colors.black ,
-
-
+    return SizedBox(
+      width: 132.3.w,   // or a fixed double like 300
+      height: 157.93.h,  // or a fixed double like 180
+      child: Card(
+        color: AppColors.CardWhiteColor,
+        elevation: 5,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(6.61.r),
+          side: BorderSide(
+            color: const Color(0xFFB9CCFF), // light‑blue outline
+            width: 2.r,
+          ),
+        ),
+        child: Padding(
+          padding: EdgeInsets.all(16.0.r),
+          child:image
+        ),
+      ),
     );
   }
 }

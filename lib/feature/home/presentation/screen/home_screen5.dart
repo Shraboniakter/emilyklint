@@ -40,10 +40,21 @@ class HomeScreen5 extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 50.h),
-
-
-
-
+              GridView.builder(
+                shrinkWrap: true,
+                primary: false,
+                physics: NeverScrollableScrollPhysics(),
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: 2, // two columns (change for tablets)
+                  crossAxisSpacing: 8,
+                  mainAxisSpacing: 8,
+                  childAspectRatio: 0.9,
+                ),
+                itemCount: 4,
+                itemBuilder: (context, index) {
+                  return UseableCard(image: Image.asset(AssetPath.image1));
+                },
+              ),
 
             ],
           ),
