@@ -8,17 +8,22 @@ class CustomCard extends StatelessWidget {
   final String label;
   final double? width;
   final double? height;
+  final bool? isBorderColor;
+  final bool? isCardColor;
   const CustomCard({
     super.key,
     required this.letter,
     required this.label,
     this.width,
     this.height,
+    this.isBorderColor,
+    this.isCardColor,
   });
 
   @override
   Widget build(BuildContext context) {
     return Card(
+      color: AppColors.CardWhiteColor,
       elevation: 5.r,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12.r),

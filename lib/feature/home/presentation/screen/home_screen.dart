@@ -68,7 +68,15 @@ class HomeScreen extends StatelessWidget {
                 itemCount: data.length,
                 itemBuilder: (context, index) {
                   var item = data[index];
-                  return CustomCard(letter: item['serial'], label: item["value"]);
+                  return CustomCard(
+                    letter: item['serial'],
+                    label: item['value'],
+
+
+
+
+
+                  );
                 },
               ),
             ],

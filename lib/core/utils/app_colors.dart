@@ -8,4 +8,6 @@ class AppColors{
   static const Color greyColor = Color(0xFF636F85);
   static const Color CardWhiteColor = Color(0xFFFFFFFF);
   static const Color CardPurpleColor= Color(0xFFA7C8FF);
+  static const Color Cardgreen= Color(0xFF52C41A);
+
 }
