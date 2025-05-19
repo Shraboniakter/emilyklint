@@ -5,6 +5,7 @@ class AssetPath{
   static const String verify = "assets/images/verify.png";
   static const String frame = "assets/images/Frame.png";
   static const String Layer = "assets/images/Layer.png";
+  static const String frame1 = "assets/images/Frame1.png";
 
 
 }

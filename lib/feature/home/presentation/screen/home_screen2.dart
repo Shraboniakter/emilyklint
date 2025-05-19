@@ -59,6 +59,8 @@ class HomeScreen2 extends StatelessWidget {
                       letter: item['serial'],
                       label: item['value'],
                       onClick: () {
+                        debugPrint("==========>>hello world");
+
                         Get.toNamed(AppRoutes.home_screen3);
                         print("shraboni");
                       },

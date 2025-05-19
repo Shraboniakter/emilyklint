@@ -6,6 +6,7 @@ import 'package:emilyklint/feature/auth/screen/verify_screen.dart';
 import 'package:emilyklint/feature/home/presentation/screen/home_screen.dart';
 import 'package:emilyklint/feature/home/presentation/screen/home_screen2.dart';
 import 'package:emilyklint/feature/home/presentation/screen/home_screen3.dart';
+import 'package:emilyklint/feature/home/presentation/screen/home_screen5.dart';
 import 'package:emilyklint/feature/splash/screen/splash_screen.dart';
 import 'package:get/get.dart';
 
@@ -24,6 +25,7 @@ class AppRoutes{
   static const String home_screen2="/home_screen2";
   static const String home_screen3="/home_screen3";
   static const String home_screen4="/home_screen4";
+  static const String home_screen5="/home_screen5";
 
 
   final List <GetPage> pages= [
@@ -38,6 +40,7 @@ class AppRoutes{
     GetPage(name: home_screen2, page:()=>HomeScreen2()),
     GetPage(name: home_screen3, page:()=>HomeScreen3()),
     GetPage(name: home_screen4, page:()=>HomeScreen4()),
+    GetPage(name: home_screen5, page:()=>HomeScreen5()),
 
 
   ];

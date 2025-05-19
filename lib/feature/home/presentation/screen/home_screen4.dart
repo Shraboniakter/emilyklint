@@ -58,7 +58,10 @@ class HomeScreen4 extends StatelessWidget {
                   return CustomCard(
                     letter: item['serial'],
                     label: item['value'],
-                    onClick: () {},
+                    onClick: () {
+                      Get.toNamed(AppRoutes.home_screen5);
+
+                    },
                   );
                 },
               ),
