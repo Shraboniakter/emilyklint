@@ -47,6 +47,7 @@ class HomeScreen extends StatelessWidget {
       body: SingleChildScrollView(
         child: Padding(
           padding: EdgeInsets.all(16.0.r),
+
           child: Column(
             children: [
               Center(
