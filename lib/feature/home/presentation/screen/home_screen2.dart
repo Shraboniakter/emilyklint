@@ -61,7 +61,7 @@ class HomeScreen2 extends StatelessWidget {
                       onClick: () {
                         debugPrint("==========>>hello world");
 
-                        Get.toNamed(AppRoutes.home_screen3);
+                        Get.toNamed(AppRoutes.home_screen3,);
                         print("shraboni");
                       },
                     );

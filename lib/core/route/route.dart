@@ -29,18 +29,18 @@ class AppRoutes{
 
 
   final List <GetPage> pages= [
-    GetPage(name: splash, page: ()=> SplashScreen()),
+    GetPage(name: splash, page: ()=> SplashScreen(),),
     GetPage(name: signin, page: ()=> SignIn_Screen ()),
     GetPage(name: signup, page: ()=> Signup()),
     GetPage(name: resetpassword, page: ()=> ResetPassword()),
     GetPage(name: verify, page: ()=> VerifyScreen()),
     GetPage(name: create_new_password, page:()=> CreateNewPassword()),
     GetPage(name: password_changed, page: ()=> PasswordChanged()),
-    GetPage(name: home_screen, page: ()=>HomeScreen()),
-    GetPage(name: home_screen2, page:()=>HomeScreen2()),
-    GetPage(name: home_screen3, page:()=>HomeScreen3()),
-    GetPage(name: home_screen4, page:()=>HomeScreen4()),
-    GetPage(name: home_screen5, page:()=>HomeScreen5()),
+    GetPage(name: home_screen, page: ()=>HomeScreen(),transition: Transition.rightToLeft),
+    GetPage(name: home_screen2, page:()=>HomeScreen2(),transition:Transition.rightToLeft ),
+    GetPage(name: home_screen3, page:()=>HomeScreen3(),transition: Transition.rightToLeft),
+    GetPage(name: home_screen4, page:()=>HomeScreen4(),transition: Transition.rightToLeft),
+    GetPage(name: home_screen5, page:()=>HomeScreen5(),transition: Transition.rightToLeft),
 
 
   ];
