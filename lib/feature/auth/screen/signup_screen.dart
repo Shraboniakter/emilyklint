@@ -26,7 +26,7 @@ class Signup extends StatelessWidget {
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
-            padding: const EdgeInsets.all(16.0),
+            padding:  EdgeInsets.all(16.0.r),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -34,31 +34,31 @@ class Signup extends StatelessWidget {
                   text: "Name",
                   fontWeight: FontWeight.w500,
 
-                  size: 18.sp,
+                  size: 18.spMin,
                   color: AppColors.blackColor,
                 ),
-                SizedBox(height: 5),
+                SizedBox(height: 5.h),
                 CustomTextfield(hintText: "Enter your name"),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
                 CustomTextRoboto(
                   text: "E-mail",
                   fontWeight: FontWeight.w500,
 
-                  size: 18.sp,
+                  size: 18.spMin,
                   color: AppColors.blackColor,
                 ),
-                SizedBox(height: 5),
+                SizedBox(height: 5.h),
                 CustomTextfield(hintText: "Enter your mail address"),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
                 CustomTextRoboto(
                   text: "Password",
                   fontWeight: FontWeight.w500,
-                  size: 18.sp,
+                  size: 18.spMin,
                   color: AppColors.blackColor,
                 ),
-                SizedBox(height: 5),
+                SizedBox(height: 5.h),
                 CustomTextfield(hintText: "********"),
-                SizedBox(height: 30),
+                SizedBox(height: 30.h),
 
                 CustomBottom(
                   text: "Sign Up",
@@ -66,16 +66,16 @@ class Signup extends StatelessWidget {
                   showGoogleIcon: false,
                   onClick: () {},
                 ),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
                 Center(
                   child: CustomTextRoboto(
                     text: "Or Sign Up with",
                     color: AppColors.blackColor,
-                    size: 14.sp,
+                    size: 14.spMin,
                     fontWeight: FontWeight.w500,
                   ),
                 ),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
 
                 CustomBottom(
                   text: "Sign Up with Google",
@@ -94,7 +94,7 @@ class Signup extends StatelessWidget {
                         CustomTextRoboto(
                           text: "Already have an account?",
                           fontWeight: FontWeight.w500,
-                          size: 14.sp,
+                          size: 14.spMin,
                         ),
                         InkWell(
                           onTap: () {
@@ -107,7 +107,7 @@ class Signup extends StatelessWidget {
                             child: CustomTextRoboto(
                               text: "Sign In",
                               color: AppColors.purpleColor,
-                              size: 14.sp,
+                              size: 14.spMin,
                               fontWeight: FontWeight.w500,
                             ),
                           ),

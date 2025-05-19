@@ -65,13 +65,13 @@ class CustomTextfield extends StatelessWidget {
           )
         ),
         enabledBorder:  OutlineInputBorder(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(16.r),
             borderSide: BorderSide(
                 color: AppColors.whiteColor.withOpacity(0.1)
             )
         ),
         focusedBorder:  OutlineInputBorder(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(16.r),
             borderSide: BorderSide(
                 color: AppColors.whiteColor.withOpacity(0.1)
             )

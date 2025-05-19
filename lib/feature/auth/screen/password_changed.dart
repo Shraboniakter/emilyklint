@@ -22,19 +22,19 @@ class PasswordChanged extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Center(child: Image.asset(AssetPath.verify)),
-              SizedBox(height: 20),
+              SizedBox(height: 20.h),
               CustomTextRoboto(text: "Your Password changed",
                 size: 20.spMin,
                 color: AppColors.blackColor,
 
               ),
-              SizedBox(height: 10),
+              SizedBox(height: 10.h),
               CustomTextRoboto(
                 text: "Your password has been successfully Changed",
                 size: 16.spMin,
                 color: AppColors.greyColor,
               ),
-              SizedBox(height: 20),
+              SizedBox(height: 20.h),
               CustomBottom(
                 text: "Log In",
                 textColor: true,

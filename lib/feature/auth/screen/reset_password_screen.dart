@@ -28,7 +28,7 @@ class ResetPassword extends StatelessWidget {
       ),
       body: SingleChildScrollView(
         child: Padding(
-          padding: const EdgeInsets.all(16.0),
+          padding:  EdgeInsets.all(16.0.r),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -36,28 +36,28 @@ class ResetPassword extends StatelessWidget {
                 text: "Reset Password",
                 color: AppColors.blackColor,
                 fontWeight: FontWeight.w500,
-                size: 18.sp,
+                size: 18.spMin,
               ),
-              SizedBox(height: 10),
+              SizedBox(height: 10.h),
               CustomTextRoboto(
                 text:
                     "Enter the email associated with "
                     "your account and we’ll send an email with instructions to "
                     "reset your password.",
-                size: 16.sp,
+                size: 16.spMin,
                 color: AppColors.greyColor,
               ),
-              SizedBox(height: 30),
+              SizedBox(height: 30.h),
               CustomTextRoboto(
                 text: "E-mail",
                 fontWeight: FontWeight.w500,
 
-                size: 18.sp,
+                size: 18.spMin,
                 color: AppColors.blackColor,
               ),
-              SizedBox(height: 10),
+              SizedBox(height: 10.h),
               CustomTextfield(hintText: "Enter your mail address"),
-              SizedBox(height: 50),
+              SizedBox(height: 50.h),
               CustomBottom(
                 text: "Send Code",
                 textColor: true,

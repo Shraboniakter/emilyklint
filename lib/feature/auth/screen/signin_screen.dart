@@ -62,14 +62,14 @@ class SignIn_Screen extends StatelessWidget {
                     return null;
                   },
                 ),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
                 CustomTextRoboto(
                   text: "Password",
                   fontWeight: FontWeight.w500,
-                  size: 18.sp,
+                  size: 18.spMin,
                   color: AppColors.blackColor,
                 ),
-                SizedBox(height: 5),
+                SizedBox(height: 5.h),
                 CustomTextfield(
                   validator: (value) {
                     if (value == null || value.isEmpty) {
@@ -84,7 +84,7 @@ class SignIn_Screen extends StatelessWidget {
 
                   hintText: "********",
                 ),
-                SizedBox(height: 30),
+                SizedBox(height: 30.h),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -92,7 +92,7 @@ class SignIn_Screen extends StatelessWidget {
                       scale: 1.6,
                       child: Checkbox(
                         shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(4),
+                          borderRadius: BorderRadius.circular(4.r),
                         ),
                         checkColor: AppColors.purpleColor,
                         activeColor: AppColors.purpleColor.withOpacity(0.2),
@@ -108,14 +108,14 @@ class SignIn_Screen extends StatelessWidget {
                       child: CustomTextRoboto(
                         text: "Forgot Password?",
                         color: AppColors.purpleColor,
-                        size: 14.sp,
+                        size: 14.spMin,
                         fontWeight: FontWeight.w500,
                       ),
                     ),
                   ],
                 ),
 
-                SizedBox(height: 30),
+                SizedBox(height: 30.h),
 
                 CustomBottom(
                   text: "Sign In",
@@ -134,16 +134,16 @@ class SignIn_Screen extends StatelessWidget {
                     }
                   },
                 ),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
                 Center(
                   child: CustomTextRoboto(
                     text: "Or Sign In with",
                     color: AppColors.blackColor,
-                    size: 14.sp,
+                    size: 14.spMin,
                     fontWeight: FontWeight.w500,
                   ),
                 ),
-                SizedBox(height: 20),
+                SizedBox(height: 20.h),
 
                 CustomBottom(
                   text: "Sign In with Google",
@@ -162,7 +162,7 @@ class SignIn_Screen extends StatelessWidget {
                         CustomTextRoboto(
                           text: "Don’t have an account?",
                           fontWeight: FontWeight.w500,
-                          size: 14.sp,
+                          size: 14.spMin,
                         ),
                         InkWell(
                           onTap: () {
@@ -171,7 +171,7 @@ class SignIn_Screen extends StatelessWidget {
                           child: CustomTextRoboto(
                             text: "Sign Up",
                             color: AppColors.purpleColor,
-                            size: 14.sp,
+                            size: 14.spMin,
                             fontWeight: FontWeight.w500,
                           ),
                         ),

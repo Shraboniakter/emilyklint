@@ -13,8 +13,8 @@ import '../../../core/utils/app_colors.dart';
 class VerifyScreen extends StatelessWidget {
   final TextEditingController pinController = TextEditingController();
   final defaultPinTheme = PinTheme(
-    width: 56,
-    height: 56,
+    width: 56.w,
+    height: 56.h,
     textStyle: TextStyle(
       fontSize: 20,
       color: AppColors.greyColor,
@@ -22,7 +22,7 @@ class VerifyScreen extends StatelessWidget {
     ),
     decoration: BoxDecoration(
       border: Border.all(color: Color.fromRGBO(234, 239, 243, 1)),
-      borderRadius: BorderRadius.circular(20),
+      borderRadius: BorderRadius.circular(20.r),
     ),
   );
 
@@ -30,7 +30,7 @@ class VerifyScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final focusedPinTheme = defaultPinTheme.copyDecorationWith(
       border: Border.all(color: AppColors.purpleColor),
-      borderRadius: BorderRadius.circular(8),
+      borderRadius: BorderRadius.circular(8.r),
     );
 
     final submittedPinTheme = defaultPinTheme.copyWith(
@@ -56,14 +56,14 @@ class VerifyScreen extends StatelessWidget {
       ),
       body: SingleChildScrollView(
         child: Padding(
-          padding: const EdgeInsets.all(30.0),
+          padding: EdgeInsets.all(30.0.r),
           child: Column(
             children: [
               CustomTextRoboto(
                 text:
                     "An email with a verification code has been send to your email",
                 fontWeight: FontWeight.w400,
-                size: 16.sp,
+                size: 16.spMin,
                 color: AppColors.greyColor,
               ),
               SizedBox(height: 50.h),
