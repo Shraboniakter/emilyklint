@@ -1,3 +1,4 @@
+import 'package:emilyklint/core/global_widget/useable_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -31,7 +32,7 @@ class HomeScreen5 extends StatelessWidget {
             children: [
               Center(
                 child: CustomTextRoboto(
-                  text: "What is the ruling planet of Cancer?",
+                  text: "What is the symbol for Aries?",
 
                   size: 20.spMin,
                   fontWeight: FontWeight.w600,
@@ -39,8 +40,7 @@ class HomeScreen5 extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 50.h),
-              Image.asset(AssetPath.Layer),
-              SizedBox(height: 40.h),
+
 
 
             ],
