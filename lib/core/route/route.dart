@@ -33,6 +33,7 @@ class AppRoutes{
     GetPage(name: create_new_password, page:()=> CreateNewPassword()),
     GetPage(name: password_changed, page: ()=> PasswordChanged()),
     GetPage(name: home_screen, page: ()=>HomeScreen()),
+    GetPage(name: home_screen2, page:()=>HomeScreen2()),
     GetPage(name: home_screen3, page:()=>HomeScreen3()),
 
   ];

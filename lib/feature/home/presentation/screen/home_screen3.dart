@@ -26,7 +26,7 @@ class HomeScreen3 extends StatelessWidget {
         title: Image.asset(AssetPath.frame),
         leading: InkWell(
           onTap: () {
-            Get.offAllNamed(AppRoutes.signin);
+            Get.offAllNamed(AppRoutes.home_screen2);
           },
           child: Icon(Icons.arrow_back_rounded),
         ),
