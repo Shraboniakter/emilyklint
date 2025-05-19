@@ -1,3 +1,4 @@
+import 'package:emilyklint/core/global_widget/custom_bottom.dart';
 import 'package:emilyklint/core/global_widget/useable_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -55,7 +56,13 @@ class HomeScreen5 extends StatelessWidget {
                   return UseableCard(image: Image.asset(AssetPath.image1));
                 },
               ),
-
+              SizedBox(height:40.h),
+              CustomBottom(
+                text: "Continue",
+                showGoogleIcon: false,
+                textColor: true,
+                onClick: () {},
+              ),
             ],
           ),
         ),
