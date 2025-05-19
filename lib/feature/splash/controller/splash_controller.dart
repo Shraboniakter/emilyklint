@@ -14,7 +14,7 @@ class SplashController extends GetxController{
   }
 
   void _goToNextScreen() async{
-    await Future.delayed(Duration(seconds: 10),(){
+    await Future.delayed(Duration(seconds: 5),(){
       debugPrint("============>>>timer end");
       Get.offAllNamed(AppRoutes.signin);
     });

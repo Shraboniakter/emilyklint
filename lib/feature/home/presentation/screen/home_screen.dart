@@ -5,7 +5,6 @@ import 'package:emilyklint/core/utils/assetpaths.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart';
 
 import '../../../../core/route/route.dart';
 
@@ -14,24 +13,11 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final List data= [
-      {
-        'serial':'A',
-        'value' : 'Taurus'
-      },
-      {
-        'serial':'B',
-        'value' : 'Aries'
-      },
-      {
-        'serial':'C',
-        'value' : 'Gemini'
-      },
-      {
-        'serial':'D',
-        'value' : 'Cancer'
-      },
-
+    final List data = [
+      {'serial': 'A', 'value': 'Taurus'},
+      {'serial': 'B', 'value': 'Aries'},
+      {'serial': 'C', 'value': 'Gemini'},
+      {'serial': 'D', 'value': 'Cancer'},
     ];
 
     return Scaffold(
@@ -71,11 +57,10 @@ class HomeScreen extends StatelessWidget {
                   return CustomCard(
                     letter: item['serial'],
                     label: item['value'],
-
-
-
-
-
+                    onClick: () {
+                      Get.toNamed(AppRoutes.home_screen2);
+                      print("shrabon");
+                    },
                   );
                 },
               ),
