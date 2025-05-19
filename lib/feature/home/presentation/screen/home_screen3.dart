@@ -16,10 +16,10 @@ class HomeScreen3 extends StatelessWidget {
   Widget build(BuildContext context) {
 
     final List data = [
-      {'serial': 'A', 'value': 'Virgo'},
-      {'serial': 'B', 'value': 'Leo'},
-      {'serial': 'C', 'value': 'Gemini'},
-      {'serial': 'D', 'value': 'Aquarius'},
+      {'serial': 'A', 'value': 'Earth'},
+      {'serial': 'B', 'value': 'Air'},
+      {'serial': 'C', 'value': 'Fire'},
+      {'serial': 'D', 'value': 'Water'},
     ];
     return Scaffold(
       appBar: AppBar(
@@ -59,7 +59,9 @@ class HomeScreen3 extends StatelessWidget {
                   return CustomCard(
                     letter: item['serial'],
                     label: item['value'],
-                    onClick: () {},
+                    onClick: () {
+                      Get.toNamed(AppRoutes.home_screen4);
+                    },
                   );
                 },
               ),

@@ -10,6 +10,7 @@ import 'package:emilyklint/feature/splash/screen/splash_screen.dart';
 import 'package:get/get.dart';
 
 import '../../feature/auth/screen/signin_screen.dart';
+import '../../feature/home/presentation/screen/home_screen4.dart';
 
 class AppRoutes{
   static const String splash = "/splash";
@@ -22,6 +23,7 @@ class AppRoutes{
   static const String home_screen="/home_screen";
   static const String home_screen2="/home_screen2";
   static const String home_screen3="/home_screen3";
+  static const String home_screen4="/home_screen4";
 
 
   final List <GetPage> pages= [
@@ -35,6 +37,8 @@ class AppRoutes{
     GetPage(name: home_screen, page: ()=>HomeScreen()),
     GetPage(name: home_screen2, page:()=>HomeScreen2()),
     GetPage(name: home_screen3, page:()=>HomeScreen3()),
+    GetPage(name: home_screen4, page:()=>HomeScreen4()),
+
 
   ];
 }
